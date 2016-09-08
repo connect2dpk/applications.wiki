@@ -1,4 +1,5 @@
 **Dump Database**
 
-Export Database: mongodump --db TNT -o C:\Accenture\test\test.json
-Import Database: mongorestore --db TNT --drop <JSON-File-Path>
+Export Database: `mongodump --db TNT -o C:\Projects\test\test.json`
+
+Import Database: `mongorestore --db TNT --drop <JSON-File-Path>`
