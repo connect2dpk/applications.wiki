@@ -1,7 +1,6 @@
 ## Below are the steps used to be followed to create and start a DJango web application.
 
 **Step-1: Create a new Django project in eclipse.**
-
 • Make sure while creating the project you don’t include any special characters in the project name.
 
 **Step-2: Migrate the project**
