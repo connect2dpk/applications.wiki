@@ -13,13 +13,21 @@
 • Add the below code to change the port number in manage.py
 
 `try:`
+
 	`# Customizing default port number of Django server`
+
 	`import django`
+
 	`django.setup()`
+
 	`from django.core.management.commands.runserver import Command as runserver`
+
 	`runserver.default_port = "8888"`
+
 	`# Code to customize default port number ends  `
+
 	`from django.core.management import execute_from_command_line`
+
 `except ImportError:`
 
 **Step-4: Create an app in the project**
