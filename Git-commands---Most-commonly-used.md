@@ -33,6 +33,7 @@
 => git merge myBranch // To merge myBranch in master
 
 **-----------git merge conflict resolution-------**
+
 _~> Solution-1 <~_
 
 => git merge myBranch
