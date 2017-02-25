@@ -96,6 +96,12 @@ LOG_LOCATION = os.path.join(BASE_DIR, 'logs')
 LOGGING = {
     'version': 1,
 
+    LOG_LOCATION = os.path.join(BASE_DIR, 'logs')
+    
+    LOGGING = {
+
+    'version': 1,
+
     'disable_existing_loggers': False,
 
     'formatters': {
