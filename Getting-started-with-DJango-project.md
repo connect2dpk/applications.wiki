@@ -93,7 +93,6 @@ def index(request):
 •	To enable logging make the following changes in settings.py
 
 Enabling logging for the application
-
 LOGGING = {
     'version': 1,
 
