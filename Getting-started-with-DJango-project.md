@@ -92,10 +92,8 @@ def index(request):
 
 •	To enable logging make the following changes in settings.py
 
-`LOG_LOCATION = os.path.join(BASE_DIR, 'logs')`
-
-`LOGGING = {`
-
+LOG_LOCATION = os.path.join(BASE_DIR, 'logs')
+LOGGING = {
     'version': 1,
 
     'disable_existing_loggers': False,
