@@ -1,6 +1,6 @@
-`git init //initialze git repository`
+=> git init //initialze git repository
 
-`git add --all`
+=> git add --all
 
 => git commit
 
