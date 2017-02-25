@@ -153,12 +153,12 @@ Enabling logging for the application
 
 **How to use logging in python files**
 
-import logging
+`import logging`
 
-logger = logging.getLogger('django')
+`logger = logging.getLogger('django')`
 
-logger.info('>> Entering getOrganizationList()')
+`logger.info('>> Entering getOrganizationList()')`
 
-....
+`....`
 
-logger.info('<< Exiting getOrganizationList()')
+`logger.info('<< Exiting getOrganizationList()')`
