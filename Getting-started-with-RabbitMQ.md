@@ -13,9 +13,6 @@ JMS provides only 2 messaging models: (1) Point to Point (2) Producer and Consum
 Whereas AMQP provides 4 messaging models:
 
 Direct exchange
-
 Fanout exchange
-
 Topic exchange
-
 Headers exchange
