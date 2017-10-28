@@ -1,6 +1,6 @@
 With growing need and popularity of AI, crawling data from web and summarizing the data based on business requirement is a one of the most common problems now a days many people has to deal with. The problem becomes more challenging when the data-sources can be any website or large set of websites as providing a generic solution which suffice such business requirement is very difficult.
 
-                I have been dealing with such problems from last couple of years and recently I tried an approach which I found is a very reliable, easy to maintain, robust and optimized.
+I have been dealing with such problems from last couple of years and recently I tried an approach which I found is a very reliable, easy to maintain, robust and optimized.
 
 The approach is 3M approach where 3M’s mean following:
 
