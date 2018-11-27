@@ -23,3 +23,19 @@ Import Data from CSV:
 **For restoring the complete folder exported by mongodump:**
 
 `mongorestore -d db_name /path/`
+
+**MongoDB update Document**
+db.getCollection('collectionName').find({"supplier_id":/sdr/}).snapshot().forEach(
+    function (elem) {
+        db.getCollection('collectionName').update(
+            {
+                _id: elem._id
+            },
+            {
+                $set: {
+                    supplier_id: 'ai_sdr_' + elem.supplier_id.substring(8)
+                }
+            }
+        );
+    }
+);
