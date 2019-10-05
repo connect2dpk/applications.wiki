@@ -35,17 +35,19 @@ echo 2 + 3 | bc
 less file_name (shift+g to go to the end)
 
 **Keyboard shortcuts**
+
 ctrl+a : To go to the beginning of the text 
 ctrl+e: To go to the end of the text
 ctrl+l or cmd+l : To clear the screen
 
 **Brace expansion : Multiple Options**
+
 echo test{1..10}
 mkdir test{1..10}
 
 **View Log and reformat output**
 
-grep "hello" 20191005.log | cut -b 70- | awk {'print $15'} | grep -v 'garbage' | sed 's/"//g | sed 's/,//g'
+`grep "hello" 20191005.log | cut -b 70- | awk {'print $15'} | grep -v 'garbage' | sed 's/"//g | sed 's/,//g'`
 
 awk is column based String algorithm
 sed is used for String manipulation using regex(g is for global)
