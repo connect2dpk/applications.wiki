@@ -1,20 +1,20 @@
 
 **Find List of files in a directory and there sizes on the disk**
 
-find *.log -exec du -h {} \;
+`find *.log -exec du -h {} \;`
 
 **Commonly used commands **
 date, history , ping www.google.com, curl, touch, mkdir, cp -r, head, tail, top(to view system app)
 
-**history **
-!94 (where 94 is the history item)
-control + r (to search in your history)
+**history**
+`!94 (where 94 is the history item)`
+`control + r (to search in your history)`
 
 **grep**
-grep -v (to filter out)
+`grep -v (to filter out)`
 
 **Copy remote to local**
-rsync 
+`rsync` 
 
 **calendar**
 cal
