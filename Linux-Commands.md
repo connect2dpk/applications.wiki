@@ -48,8 +48,12 @@ less file_name (shift+g to go to the end)
 
 **View Log and reformat output**
 
-`grep "hello" 20191005.log | cut -b 70- | awk {'print $15'} | grep -v 'garbage' | sed 's/"//g | sed 's/,//g'`
+* `grep "hello" 20191005.log | cut -b 70- | awk {'print $15'} | grep -v 'garbage' | sed 's/"//g | sed 's/,//g'`
+* `grep "hello" 20191005.log | cut -b 70- | awk {'print $15'} | grep -v 'garbage' | sed 's/"//g | sed 's/,//g' | sort | uniq -c`
+
 
 * awk is column based String algorithm
 * sed is used for String manipulation using regex(g is for global)
+* sort is for sorting, uniq is for unique and -c is for count
+
 
