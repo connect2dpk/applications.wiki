@@ -3,28 +3,35 @@
 
 `find *.log -exec du -h {} \;`
 
-**Commonly used commands **
+**Commonly used commands**
+
 date, history , ping www.google.com, curl, touch, mkdir, cp -r, head, tail, top(to view system app)
 
 **history**
+
 `!94 (where 94 is the history item)`
 `control + r (to search in your history)`
 
 **grep**
+
 `grep -v (to filter out)`
 
 **Copy remote to local**
+
 `rsync` 
 
 **calendar**
+
 cal
 cal 2019
 
 **Calculator**
+
 bc (to back -> quit)
 echo 2 + 3 | bc
 
 **View a file content**
+
 less file_name (shift+g to go to the end)
 
 **Keyboard shortcuts**
