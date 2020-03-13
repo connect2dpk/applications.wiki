@@ -1,3 +1,9 @@
+### Getting Started with Git Repository
+
+=> git clone https://github.com/{username}/{repo_name}.git
+
+
+### Common Commands
 => git init //initialze git repository
 
 => git add --all
