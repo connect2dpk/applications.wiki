@@ -8,6 +8,7 @@
 date, history , ping www.google.com, curl, touch, mkdir, cp -r, head, tail, top(to view system app)
 
 **Read file content**
+
 `cat server.json`
 
 **history**
